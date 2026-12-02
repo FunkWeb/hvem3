@@ -8,7 +8,7 @@
   
     
 <circle cx="75" cy="75" r="75" fill="#342e57" />
-<circle cx="75" cy="56" r="24" fill="#f4f3f8" />
-<path clip-path="url(#profile-crop)" d="M 20 155 C 0 60, 150 60, 130 155 Z" fill="#f4f3f8" />
+<circle cx="75" cy="50" r="29" fill="#fab63a" />
+<path clip-path="url(#profile-crop)" d="M 20 155 C 0 60, 150 60, 130 155 Z" fill="#fab63a" />
   
 </svg>
