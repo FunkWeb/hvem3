@@ -6,4 +6,6 @@
     --color-primary: #fab63a; /*contrast of 1.72:1 against --color-surface*/ 
     --color-primary-text: #342e57; /*contrast of 7.05:1 against --color-primary*/
     --color-primary-hover: #e89e17; /*contrast of 6.18:1 against --color-primary-text*/
+    --color-focus: #342e57; /*contrast 11.14:1 on --color-background, 12.31:1 on --color-surface*/
+    --color-border: #342e57; /*contrast 12.16:1 on --color-surface*/
 }
