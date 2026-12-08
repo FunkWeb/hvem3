@@ -1,6 +1,7 @@
 import styles from "./profileCard.module.css";
 
 type ProfileCardProps = {
+    photo?: string;
     name: string;
 };
 export function ProfileCard({ name }: ProfileCardProps) {
