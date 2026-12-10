@@ -11,7 +11,9 @@ return (
     <ul className={styles.profileGrid}>
     {profiles.map((profile) => (
         <li key={profile.id}>
-            <ProfileCard name={profile.name} />
+            <ProfileCard name={profile.name}
+             jobTitle={profile.jobTitle}
+            photo={profile.photo} />
         </li>
     ))}
     </ul>
