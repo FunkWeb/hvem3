@@ -10,7 +10,7 @@ type ProfileCardProps = {
 
 export function ProfileCard({ name, photo, jobTitle }: ProfileCardProps) {
     const [hasImageError, setHasImageError] = useState(false);
-    const imageSrc = !photo || hasImageError ? defaultProfileIcon: photo; 
+    const imageSrc = !photo || hasImageError ? defaultProfileIcon : photo; 
 
     return (
         <article className={styles.card}>
