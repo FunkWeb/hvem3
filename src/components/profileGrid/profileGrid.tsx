@@ -7,6 +7,10 @@ profiles: Profile[];
 };
 
 export function ProfileGrid({ profiles }: ProfileGridProps) {
+    if (profiles.length === 0) {
+        return <p>Ingen deltakere funnet.</p>;
+    }
+    
 return (
     <ul className={styles.profileGrid}>
     {profiles.map((profile) => (
