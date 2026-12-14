@@ -3,7 +3,7 @@ import { ProfileCard } from "../profileCard/profileCard";
 import styles from "./profileGrid.module.css";
 
 type ProfileGridProps = {
-profiles: Profile[];
+    profiles: Profile[];
 };
 
 export function ProfileGrid({ profiles }: ProfileGridProps) {
@@ -11,15 +11,15 @@ export function ProfileGrid({ profiles }: ProfileGridProps) {
         return <p>Ingen deltakere funnet.</p>;
     }
     
-return (
-    <ul className={styles.profileGrid}>
-    {profiles.map((profile) => (
-        <li key={profile.id}>
-            <ProfileCard name={profile.name}
-             jobTitle={profile.jobTitle}
-            photo={profile.photo} />
-        </li>
-    ))}
-    </ul>
+    return (
+        <ul className={styles.profileGrid}>
+        {profiles.map((profile) => (
+            <li key={profile.id}>
+                <ProfileCard name={profile.name}
+                jobTitle={profile.jobTitle}
+                photo={profile.photo} />
+            </li>
+        ))}
+        </ul>
     );
 }
