@@ -3,7 +3,7 @@ import { getProfilesByGroup } from "./profileService";
 import { GroupId } from "./groups";
 import { Profile } from "./profileTypes";
 
-//a comment😎
+//a comment :)
 export function useProfiles(groupId: GroupId) {
     const [profiles, setProfiles] = useState<Profile[]>([]);
     const [isLoading, setIsLoading] = useState(true);
