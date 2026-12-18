@@ -6,6 +6,7 @@ interface GroupNavigationProps {
     onGroupChange: (groupId: GroupId) => void;
 }
 
+
 export function GroupNavigation({activeGroupId, onGroupChange}: GroupNavigationProps) {
     return (
         <nav className={styles.nav} aria-label="Grupper">
