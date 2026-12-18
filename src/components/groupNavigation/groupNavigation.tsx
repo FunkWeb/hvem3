@@ -16,7 +16,7 @@ export function GroupNavigation({
                 <button type="button" key={group.id} aria-pressed={group.id === activeGroupId} onClick={() => onGroupChange(group.id)}>
                     {group.label}
                 </button>
-        ))}
+          ))}
         </nav>
     );
 }
