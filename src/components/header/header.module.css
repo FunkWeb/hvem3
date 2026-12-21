@@ -1,3 +1,13 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
 .logo {
   max-height: 3rem;
 }
