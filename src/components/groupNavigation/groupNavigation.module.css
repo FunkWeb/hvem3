@@ -3,3 +3,15 @@
     flex-wrap: wrap;
     gap: 0.5rem;
 }
+
+.nav button {
+    min-width: 44px;
+    min-height: 44px;
+    font: inherit;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    background-color: var(--color-primary);
+    color: var(--color-primary-text);
+    border: 2px solid var(--color-primary-text);
+    cursor: pointer;
+}
