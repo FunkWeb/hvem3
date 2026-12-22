@@ -9,7 +9,7 @@ type HeaderProps = {
 
 export function Header({ heading, children }: HeaderProps) {
   return (
-    <div>
+    <div className={styles.header}>
         <img src={logo} alt="Funkweb logo" className={styles.logo} />
       <h1>{heading}</h1>
       {children}

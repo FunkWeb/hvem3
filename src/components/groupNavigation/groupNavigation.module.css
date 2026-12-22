@@ -15,3 +15,15 @@
     border: 2px solid var(--color-primary-text);
     cursor: pointer;
 }
+
+.nav button[aria-pressed="true"] {
+    background-color: #342e57;
+    color: #f4f3f8;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.nav button[aria-pressed="false"]:hover {
+    background-color: var(--color-primary-hover);
+    color: var(--color-primary-text);
+}
