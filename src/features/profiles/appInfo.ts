@@ -1,2 +1,5 @@
+//Current version of the application. Update manually when releasing a new version.
 const APP_VERSION = "1.0.0";
-const APP_DATE = "2027-1-10";
+
+//Release date of the current version (YYYY-MM-DD). Update manually when releasing a new version.
+const APP_DATE = "2027-01-10";
