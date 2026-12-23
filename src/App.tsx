@@ -10,7 +10,7 @@ import { GroupNavigation } from "./components/groupNavigation/groupNavigation";
 function App() {
   const [activeGroupId, setActiveGroupId] = useState<GroupId>("aft");
   const activeGroup = GROUPS.find((group) => group.id === activeGroupId) ?? GROUPS[0];
-  const { profiles } = useProfiles(activeGroupId);
+  const { profiles, isLoading } = useProfiles(activeGroupId);
 
   return(
     <PageLayout
@@ -21,7 +21,11 @@ function App() {
       }
       footer={<VersionInfo/>}>
 
-      <ProfileGrid profiles={profiles}/>
+      {isLoading ? (
+        <p aria-live="polite">Laster...</p>
+      ) : (
+        <ProfileGrid profiles={profiles}/>
+      )}
     </PageLayout>
   );
 }
