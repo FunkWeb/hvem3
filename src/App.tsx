@@ -10,7 +10,7 @@ import { GroupNavigation } from "./components/groupNavigation/groupNavigation";
 function App() {
   const [activeGroupId, setActiveGroupId] = useState<GroupId>("aft");
   const activeGroup = GROUPS.find((group) => group.id === activeGroupId) ?? GROUPS[0];
-  const { profiles } = useProfiles("aft");
+  const { profiles } = useProfiles(activeGroupId);
 
   return(
     <PageLayout
